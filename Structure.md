@@ -9,6 +9,7 @@ Framework based on cloudbase-init, specialized for BSD (currently only FreeBSD).
 1. Inject user SSH key into `authorized_keys`
 2. Network configuration: IP, gateway, DNS (make according changes to rc.conf)
 3. Set hostname (and modify rc.conf)
+4. Detect all network interfaces, add them into rc.conf, set to DHCP
 
 ## bsd-cloudinit-installer
 1. Remove SSH host keys to trigger automatic key generation on next boot
