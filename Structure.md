@@ -15,8 +15,7 @@ Framework based on cloudbase-init, specialized for BSD (currently only FreeBSD).
 1. Remove SSH host keys to trigger automatic key generation on next boot
 2. Install Python environment
 3. Make bsd-cloudinit execute after `rc.subr` and before `rc.conf`
-4. Remove all user
-5. Install bsd-cloudinit
+4. Install bsd-cloudinit
 
 ## What users should do before running the installer
 1. Install & configure desired packages
