@@ -1,1 +1,2 @@
-Welcome to the bsd-cloudinit wiki!
+# Design
+- `/etc/rc` is modified so that `rc.cloudinit` is executed after `rc.subr` and before `rc.conf`
