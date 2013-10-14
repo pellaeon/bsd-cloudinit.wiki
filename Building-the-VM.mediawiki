@@ -13,3 +13,4 @@
 Change <code>ada0</code> to <code>vtbd0</code> in <code>/etc/fstab</code>
 
 == Shrinking disks==
+Shrink disk to make the image smaller. But currently it is not possible with UFS.
