@@ -1,0 +1,7 @@
+== TODO ==
+* Disable SWAP
+
+== Enlarge root partition to fill all space given by OpenStack ==
+Prerequisites: Disable SWAP, so that root partition could be enlarged with <code>gpart</code>
+
+http://leonardorame.blogspot.tw/2013/02/freebsd-resize-virtualbox-disk.html
