@@ -5,11 +5,11 @@
  easy_install iso8601
 
 == bsd-cloudinit-installer==
-`fetch https://raw.github.com/pellaeon/bsd-cloudinit-installer/master/installer.sh`
-`chmod +x installer.sh`
-`./installer.sh`
+ fetch https://raw.github.com/pellaeon/bsd-cloudinit-installer/master/installer.sh
+ chmod +x installer.sh
+ ./installer.sh
 
 == VIRTIO==
-Change `ada0` to `vtbd0` in `/etc/fstab`
+Change <code>ada0</code> to <code>vtbd0</code> in <code>/etc/fstab</code>
 
 == Shrinking disks==
