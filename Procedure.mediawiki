@@ -1,6 +1,7 @@
 == TODO ==
 * '''Big Problem''' : metadata needs network to fetch.
 Possible solution: fork bsd-cloudinit and wait for network to be up
+
 initial network should use DHCP
 * Disable SWAP
 
