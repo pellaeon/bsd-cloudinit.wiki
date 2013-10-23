@@ -23,7 +23,7 @@ So that bsd-cloudinit could grow it on first boot.
 We don't need SWAP.
 
 == Output to OpenStack console log ==
- echo 'console="comsonsole,vidconsole" >> /boot/loader.conf
+ echo 'console="comsonsole,vidconsole"' >> /boot/loader.conf
 
 == Bootloader menu delay ==
  echo 'autoboot_delay="4"' >> /boot/loader.conf
