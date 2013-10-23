@@ -3,7 +3,6 @@
 Possible solution: fork bsd-cloudinit and wait for network to be up
 
 initial network should use DHCP
-* Disable SWAP
 
 == Enlarge root partition to fill all space given by OpenStack ==
 Prerequisites: Disable SWAP, so that root partition could be enlarged with <code>gpart</code>
