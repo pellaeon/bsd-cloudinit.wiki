@@ -17,5 +17,10 @@ In virt-manager change IOs to VIRTIO, FreeBSD 9.2+ GENERIC kernel have drivers f
 == Enable DHCP ==
  echo 'ifconfig_vtnet0="DHCP"' >> /etc/rc.conf
 
+== / has to be the last partition on disk==
+So that bsd-cloudinit could grow it on first boot.
+
+We don't need SWAP.
+
 == Shrinking disks==
 Shrink disk to make the image smaller. But currently it is not possible with UFS.
