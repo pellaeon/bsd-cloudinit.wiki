@@ -10,7 +10,9 @@
  ./installer.sh
 
 == VIRTIO==
-Change <code>ada0</code> to <code>vtbd0</code> in <code>/etc/fstab</code>
+In virt-manager change IOs to VIRTIO, FreeBSD 9.2+ GENERIC kernel have drivers for them.
+* Disk: <code>vtbd</code>
+* NIC: <code>vtnet</code>
 
 == Shrinking disks==
 Shrink disk to make the image smaller. But currently it is not possible with UFS.
