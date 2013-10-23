@@ -11,8 +11,11 @@
 
 == VIRTIO==
 In virt-manager change IOs to VIRTIO, FreeBSD 9.2+ GENERIC kernel have drivers for them.
-* Disk: <code>vtbd</code>
+* Disk: <code>vtbd</code>, change <code>ada</code> to <code>vtbd</code> in <code>/etc/fstab</code>
 * NIC: <code>vtnet</code>
+
+== Enable DHCP ==
+ echo 'ifconfig_vtnet0="DHCP"' >> /etc/rc.conf
 
 == Shrinking disks==
 Shrink disk to make the image smaller. But currently it is not possible with UFS.
