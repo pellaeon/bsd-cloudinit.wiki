@@ -4,3 +4,4 @@
 == What does not work==
 * Run only on first boot
 * Grow root partition
+* SSH public key injection
