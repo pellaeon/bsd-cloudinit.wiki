@@ -1,7 +1,9 @@
 == What works==
 * Console output to OpenStack console log
 * SSH host key generation
-== What does not work==
-* Run only on first boot
 * Grow root partition
+
+== What does not work==
+* Installer: clear .history
+* Run only on first boot
 * SSH public key injection
