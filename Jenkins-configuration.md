@@ -7,6 +7,9 @@ Only tested on FreeBSD 10.2
 
 # Jenkins
 
+## Plugins
+- [Multiple SCMs Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Multiple+SCMs+Plugin)
+
 ## Job structure
 
 - bsd-cloudinit (folder)
