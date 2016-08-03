@@ -16,6 +16,8 @@ Only tested on FreeBSD 10.2
 
 ## Job structure
 
+We need 2 matrix jobs in order to monitor 2 different repos. The configurations for the build is identical.
+
 - bsd-cloudinit (folder)
   - bsd-cloudinit image build matrix (checks out bsd-cloudinit)
   - bsd-cloudinit-installer image build matrix (checks out bsd-cloudinit-installer)
