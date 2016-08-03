@@ -9,6 +9,7 @@ Only tested on FreeBSD 10.2
 
 ## Plugins
 - [Multiple SCMs Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Multiple+SCMs+Plugin)
+- [AnsiColor Plugin](https://wiki.jenkins-ci.org/display/JENKINS/AnsiColor+Plugin)
 
 ## Config
 - Job concurrency should be set to 1. Otherwise parts of the script may interfere with each other.
