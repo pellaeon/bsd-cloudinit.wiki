@@ -9,6 +9,7 @@ Only tested on FreeBSD 10.2
 
 ## Plugins
 - [Multiple SCMs Plugin](https://wiki.jenkins-ci.org/display/JENKINS/Multiple+SCMs+Plugin)
+- [GitHub pull request builder plugin](https://wiki.jenkins-ci.org/display/JENKINS/Github+pull+request+builder+plugin)
 - [AnsiColor Plugin](https://wiki.jenkins-ci.org/display/JENKINS/AnsiColor+Plugin)
 
 ## Config
