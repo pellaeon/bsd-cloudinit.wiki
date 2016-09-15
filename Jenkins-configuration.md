@@ -2,8 +2,9 @@
 
 Only tested on FreeBSD 10.2
 
-## Packages
-    pkg install bash
+## Dependencies
+    pkg install bash py27-pip
+    pip-2.7 install virtualenv
 
 # Jenkins
 
